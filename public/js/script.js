@@ -836,7 +836,7 @@ function initFooterMapLink() {
         if (!footerMap.querySelector('.map-overlay-link')) {
             const overlay = document.createElement('a');
             overlay.className = 'map-overlay-link';
-            overlay.href = 'https://maps.app.goo.gl/NmLbswz3N2wNtJdh7';
+            overlay.href = 'https://maps.app.goo.gl/dvUKJwEYAmHehsoM8';
             overlay.target = '_blank';
             overlay.title = 'Open in Google Maps';
             overlay.style.position = 'absolute';
@@ -858,7 +858,7 @@ function initFooterAddressLink() {
             const span = li.querySelector('span.text-white');
             if (span) {
                 const addressText = li.textContent.replace('Location:', '').trim();
-                li.innerHTML = `<span class="text-white">Location:</span> <a href="https://maps.app.goo.gl/NmLbswz3N2wNtJdh7" target="_blank" class="text-white-50 text-decoration-none" style="transition: color 0.3s;" onmouseover="this.style.color='var(--accent-color)'" onmouseout="this.style.color='var(--text-secondary)'">${addressText}</a>`;
+                li.innerHTML = `<span class="text-white">Location:</span> <a href="https://maps.app.goo.gl/dvUKJwEYAmHehsoM8" target="_blank" class="text-white-50 text-decoration-none" style="transition: color 0.3s;" onmouseover="this.style.color='var(--accent-color)'" onmouseout="this.style.color='var(--text-secondary)'">${addressText}</a>`;
             }
         }
     });
@@ -869,7 +869,7 @@ function initFooterAddressLink() {
         const desc = card.querySelector('p');
         if (title && title.textContent.includes('Address') && desc) {
             const addressText = desc.textContent;
-            desc.innerHTML = `<a href="https://maps.app.goo.gl/NmLbswz3N2wNtJdh7" target="_blank" class="text-white-50 text-decoration-none" style="transition: color 0.3s;" onmouseover="this.style.color='var(--accent-color)'" onmouseout="this.style.color='var(--text-secondary)'">${addressText}</a>`;
+            desc.innerHTML = `<a href="https://maps.app.goo.gl/dvUKJwEYAmHehsoM8" target="_blank" class="text-white-50 text-decoration-none" style="transition: color 0.3s;" onmouseover="this.style.color='var(--accent-color)'" onmouseout="this.style.color='var(--text-secondary)'">${addressText}</a>`;
         }
     });
 }
