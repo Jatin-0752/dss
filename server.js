@@ -244,7 +244,7 @@ app.post('/api/admin/login', (req, res) => {
     const password = (req.body.password || '').trim();
     
     const validUsers = [process.env.ADMIN_USER, 'DSSND', 'admin', 'dssnd'].filter(Boolean).map(u => u.toLowerCase());
-    const validPasses = [process.env.ADMIN_PASS, 'DSS@5252@2525@$%^#$', 'admin123'].filter(Boolean);
+    const validPasses = [process.env.ADMIN_PASS, 'DSS@#$2026%2005'].filter(Boolean);
 
     const isUserValid = validUsers.includes(username.toLowerCase());
     const isPassValid = validPasses.includes(password);
